@@ -6,6 +6,18 @@ const Navbar = () => {
       <Link to="/" className="text-xl font-bold">
         🛒 FakeStore
       </Link>
+
+      <div className="space-x-4 text-sm">
+        <Link to="/" className="hover:text-yellow-400">
+          Home
+        </Link>
+        <Link to="/cart" className="hover:text-yellow-400">
+          Profile
+        </Link>
+        <Link to="/about" className="hover:text-yellow-400">
+          About
+        </Link>
+      </div>
     </nav>
   );
 };

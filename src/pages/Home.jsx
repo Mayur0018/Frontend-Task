@@ -27,7 +27,7 @@ const Home = () => {
       />
 
       <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-        {filtered.map((product) => (
+        {filtered.slice(0,10).map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
